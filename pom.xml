@@ -66,7 +66,7 @@
              was never published to Maven Central (the index skips .57 to .59),
              so the real floor is 10.1.59.
              Remove this override once a Boot release ships >= 10.1.59. -->
-        <tomcat.version>10.1.59</tomcat.version>
+        <tomcat.version>10.1.62</tomcat.version>
         <junit-jupiter.version>5.12.2</junit-jupiter.version>
         <junit-platform.version>1.13.4</junit-platform.version>
         <mockito.version>5.19.0</mockito.version>
